@@ -1,0 +1,35 @@
+{
+  "purpose": "Controlled one-context-subgroup-at-a-time ablation; no external test data read",
+  "feature_groups": {
+    "A_all_148": 148,
+    "B_no_context_103": 103,
+    "drop_domain_triples_139": 139,
+    "drop_host_fives_139": 139,
+    "drop_path_fives_139": 139,
+    "drop_host_terms_139": 139,
+    "drop_initial_folder_139": 139
+  },
+  "feature_group_order_verified_against_project_schema": true,
+  "model": "StandardScaler + LogisticRegression(L2, C=10, class_weight=balanced, lbfgs, max_iter=5000)",
+  "cv": "5-fold StratifiedGroupKFold on deterministic 10% grouped training sample",
+  "sample_seed": 714,
+  "fold_seed": 21,
+  "threshold": 0.5,
+  "validation_splits": [
+    "iv",
+    "dev",
+    "validation"
+  ],
+  "external_splits_read": [],
+  "models_modified": false,
+  "datasets_modified": false,
+  "threshold_selection_performed": false,
+  "context_groups": [
+    "domain_triples",
+    "host_fives",
+    "path_fives",
+    "host_terms",
+    "initial_folder"
+  ],
+  "note": "Each candidate removes exactly one nine-feature context subgroup from the full 148-feature model. Ablation associations are not causal proof. No external data is read; validation metrics are at fixed 0.5."
+}

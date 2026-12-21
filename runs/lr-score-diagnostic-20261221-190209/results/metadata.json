@@ -1,0 +1,21 @@
+{
+  "purpose": "Frozen score-distribution diagnostic; no fitting, calibration, or threshold selection",
+  "LR_model": "LR_L2_balanced_C10",
+  "LR_threshold": 0.769,
+  "RF_threshold": 0.607,
+  "datasets": [
+    "training",
+    "iv",
+    "dev",
+    "validation",
+    "it",
+    "august",
+    "confirm",
+    "blind",
+    "other_source",
+    "fresh"
+  ],
+  "external_data_used_for_training": false,
+  "external_data_used_for_threshold_selection": false,
+  "features": 148
+}

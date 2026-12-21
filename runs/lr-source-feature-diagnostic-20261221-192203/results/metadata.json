@@ -1,0 +1,24 @@
+{
+  "purpose": "Fit-free source-specific feature shift and error association diagnostic",
+  "LR_model": "LR_L2_balanced_C10",
+  "LR_threshold": 0.769,
+  "RF_threshold": 0.607,
+  "features": 148,
+  "datasets": [
+    "training",
+    "iv",
+    "dev",
+    "validation",
+    "it",
+    "august",
+    "confirm",
+    "blind",
+    "other_source",
+    "fresh"
+  ],
+  "external_data_used_for_training": false,
+  "external_data_used_for_threshold_selection": false,
+  "models_modified": false,
+  "datasets_modified": false,
+  "interpretation_warning": "Feature shifts and error associations are descriptive, not causal; do not remove features solely from these rankings."
+}

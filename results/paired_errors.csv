@@ -1,0 +1,15 @@
+split,baseline,alerts_removed,new_false_alarms,misses_recovered,new_misses
+it,original,9,1961,39,18
+it,experimental,567,178,4,12
+august,original,26917,1,559,149
+august,experimental,1196,2169,48,54
+confirm,original,22940,797,0,33
+confirm,experimental,933,1384,5,3
+blind,original,10315,294,56,20
+blind,experimental,379,521,7,5
+other_source,original,46723,2,0,321
+other_source,experimental,1399,2650,107,49
+fresh,original,491,387,8,24
+fresh,experimental,112,118,6,2
+external,original,49857,798,559,182
+external,experimental,2129,3553,53,57

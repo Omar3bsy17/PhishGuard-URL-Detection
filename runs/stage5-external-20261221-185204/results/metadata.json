@@ -1,0 +1,38 @@
+{
+  "purpose": "Frozen Stage 5 external evaluation: Logistic Regression vs original Random Forest",
+  "external_splits": [
+    "it",
+    "august",
+    "confirm",
+    "blind",
+    "other_source",
+    "fresh"
+  ],
+  "external_data_used_for_training": false,
+  "external_data_used_for_threshold_selection": false,
+  "logistic_regression": {
+    "model": "LR_L2_balanced_C10",
+    "C": 10.0,
+    "threshold": 0.769,
+    "threshold_selected_on": [
+      "iv",
+      "dev",
+      "validation"
+    ]
+  },
+  "random_forest": {
+    "model": "RF-26-2-16",
+    "fpr_constrained_threshold": 0.607,
+    "fpr_constrained_threshold_selected_on": [
+      "iv",
+      "dev",
+      "validation"
+    ],
+    "existing_shipped_high_recall_threshold": 0.048
+  },
+  "max_fpr_requirement": 0.05,
+  "feature_count": 148,
+  "training_reference_tables_match": true,
+  "original_random_forest_artifact_modified": false,
+  "existing_application_model_modified": false
+}

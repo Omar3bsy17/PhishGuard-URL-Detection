@@ -1,0 +1,26 @@
+{
+  "config": {
+    "model": "LogisticRegression",
+    "penalty": "l2",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "threshold": 0.5,
+    "phishing_label": 0
+  },
+  "training_partition_only": true,
+  "external_partitions_read": [],
+  "development_sample": "GroupShuffleSplit test_size=0.10, random_state=714",
+  "cv": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=21)",
+  "per_fold_reference_split": "GroupShuffleSplit test_size=0.29, random_state=202",
+  "learning_curve_sampling": "Nested whole-group GroupShuffleSplit subsets at 25/50/75%; 100% uses all classifier-fit rows; seed=4100+fold",
+  "threshold_note": "0.5 is diagnostic only; no operating threshold selected",
+  "feature_count": 148,
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ]
+}

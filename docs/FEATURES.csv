@@ -1,0 +1,149 @@
+Position,Feature,Group,Origin,Implemented in
+1,url_length,URL counts and flags,Original,src/feature_extraction.py
+2,is_https,URL counts and flags,Original,src/feature_extraction.py
+3,digit_count,URL counts and flags,Original,src/feature_extraction.py
+4,letter_count,URL counts and flags,Original,src/feature_extraction.py
+5,dot_count,URL counts and flags,Original,src/feature_extraction.py
+6,hyphen_count,URL counts and flags,Original,src/feature_extraction.py
+7,at_count,URL counts and flags,Original,src/feature_extraction.py
+8,qmark_count,URL counts and flags,Original,src/feature_extraction.py
+9,equal_count,URL counts and flags,Original,src/feature_extraction.py
+10,amp_count,URL counts and flags,Original,src/feature_extraction.py
+11,slash_count,URL counts and flags,Original,src/feature_extraction.py
+12,subdomain_count,URL counts and flags,Original,src/feature_extraction.py
+13,is_ip,URL counts and flags,Original,src/feature_extraction.py
+14,domain_length,URL counts and flags,Original,src/feature_extraction.py
+15,path_length,URL counts and flags,Original,src/feature_extraction.py
+16,has_port,URL counts and flags,Original,src/feature_extraction.py
+17,special_char_count,URL counts and flags,Original,src/feature_extraction.py
+18,host_count_a,Hostname letter counts,Original,src/feature_extraction.py
+19,host_count_b,Hostname letter counts,Original,src/feature_extraction.py
+20,host_count_c,Hostname letter counts,Original,src/feature_extraction.py
+21,host_count_d,Hostname letter counts,Original,src/feature_extraction.py
+22,host_count_e,Hostname letter counts,Original,src/feature_extraction.py
+23,host_count_f,Hostname letter counts,Original,src/feature_extraction.py
+24,host_count_g,Hostname letter counts,Original,src/feature_extraction.py
+25,host_count_h,Hostname letter counts,Original,src/feature_extraction.py
+26,host_count_i,Hostname letter counts,Original,src/feature_extraction.py
+27,host_count_j,Hostname letter counts,Original,src/feature_extraction.py
+28,host_count_k,Hostname letter counts,Original,src/feature_extraction.py
+29,host_count_l,Hostname letter counts,Original,src/feature_extraction.py
+30,host_count_m,Hostname letter counts,Original,src/feature_extraction.py
+31,host_count_n,Hostname letter counts,Original,src/feature_extraction.py
+32,host_count_o,Hostname letter counts,Original,src/feature_extraction.py
+33,host_count_p,Hostname letter counts,Original,src/feature_extraction.py
+34,host_count_q,Hostname letter counts,Original,src/feature_extraction.py
+35,host_count_r,Hostname letter counts,Original,src/feature_extraction.py
+36,host_count_s,Hostname letter counts,Original,src/feature_extraction.py
+37,host_count_t,Hostname letter counts,Original,src/feature_extraction.py
+38,host_count_u,Hostname letter counts,Original,src/feature_extraction.py
+39,host_count_v,Hostname letter counts,Original,src/feature_extraction.py
+40,host_count_w,Hostname letter counts,Original,src/feature_extraction.py
+41,host_count_x,Hostname letter counts,Original,src/feature_extraction.py
+42,host_count_y,Hostname letter counts,Original,src/feature_extraction.py
+43,host_count_z,Hostname letter counts,Original,src/feature_extraction.py
+44,name_length,URL structure and character distribution,Experimental and submission,src/url_signals.py
+45,suffix_length,URL structure and character distribution,Experimental and submission,src/url_signals.py
+46,prefix_length,URL structure and character distribution,Experimental and submission,src/url_signals.py
+47,max_host_label,URL structure and character distribution,Experimental and submission,src/url_signals.py
+48,host_digits,URL structure and character distribution,Experimental and submission,src/url_signals.py
+49,name_digits,URL structure and character distribution,Experimental and submission,src/url_signals.py
+50,longest_digit_run,URL structure and character distribution,Experimental and submission,src/url_signals.py
+51,host_hyphens,URL structure and character distribution,Experimental and submission,src/url_signals.py
+52,prefix_dots,URL structure and character distribution,Experimental and submission,src/url_signals.py
+53,host_unique_fraction,URL structure and character distribution,Experimental and submission,src/url_signals.py
+54,name_entropy,URL structure and character distribution,Experimental and submission,src/url_signals.py
+55,name_vowel_fraction,URL structure and character distribution,Experimental and submission,src/url_signals.py
+56,name_letter_fraction,URL structure and character distribution,Experimental and submission,src/url_signals.py
+57,name_digit_fraction,URL structure and character distribution,Experimental and submission,src/url_signals.py
+58,digit_letter_changes,URL structure and character distribution,Experimental and submission,src/url_signals.py
+59,max_alpha_run,URL structure and character distribution,Experimental and submission,src/url_signals.py
+60,has_unicode_or_idn,URL structure and character distribution,Experimental and submission,src/url_signals.py
+61,path_depth,URL structure and character distribution,Experimental and submission,src/url_signals.py
+62,path_digits,URL structure and character distribution,Experimental and submission,src/url_signals.py
+63,path_hyphens,URL structure and character distribution,Experimental and submission,src/url_signals.py
+64,path_underscores,URL structure and character distribution,Experimental and submission,src/url_signals.py
+65,path_dots,URL structure and character distribution,Experimental and submission,src/url_signals.py
+66,longest_path_piece,URL structure and character distribution,Experimental and submission,src/url_signals.py
+67,path_extension_len,URL structure and character distribution,Experimental and submission,src/url_signals.py
+68,path_alpha_words,URL structure and character distribution,Experimental and submission,src/url_signals.py
+69,path_escapes,URL structure and character distribution,Experimental and submission,src/url_signals.py
+70,path_entropy,URL structure and character distribution,Experimental and submission,src/url_signals.py
+71,query_len,URL structure and character distribution,Experimental and submission,src/url_signals.py
+72,query_parameter_count,URL structure and character distribution,Experimental and submission,src/url_signals.py
+73,fragment_len,URL structure and character distribution,Experimental and submission,src/url_signals.py
+74,path_to_host_length,URL structure and character distribution,Experimental and submission,src/url_signals.py
+75,user_info_present,URL structure and character distribution,Experimental and submission,src/url_signals.py
+76,separators_in_host,URL structure and character distribution,Experimental and submission,src/url_signals.py
+77,path_non_ascii,URL structure and character distribution,Experimental and submission,src/url_signals.py
+78,trailing_slash,URL structure and character distribution,Experimental and submission,src/url_signals.py
+79,has_www,URL structure and character distribution,Experimental and submission,src/url_signals.py
+80,is_country_code,URL structure and character distribution,Experimental and submission,src/url_signals.py
+81,is_com,URL structure and character distribution,Experimental and submission,src/url_signals.py
+82,is_org,URL structure and character distribution,Experimental and submission,src/url_signals.py
+83,is_net,URL structure and character distribution,Experimental and submission,src/url_signals.py
+84,is_edu_or_gov,URL structure and character distribution,Experimental and submission,src/url_signals.py
+85,host_grams_mean_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+86,host_grams_max_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+87,host_grams_min_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+88,host_grams_known_fraction,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+89,host_grams_mean_support,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+90,path_grams_mean_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+91,path_grams_max_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+92,path_grams_min_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+93,path_grams_known_fraction,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+94,path_grams_mean_support,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+95,path_terms_mean_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+96,path_terms_max_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+97,path_terms_min_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+98,path_terms_known_fraction,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+99,path_terms_mean_support,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+100,suffix_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+101,suffix_support,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+102,file_type_log_ratio,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+103,file_type_support,"Training frequencies for short sequences, terms, suffixes and extensions",Experimental and submission,src/url_signals.py
+104,domain_triples_mean_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+105,domain_triples_min_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+106,domain_triples_max_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+107,domain_triples_fraction_seen,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+108,domain_triples_mean_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+109,domain_triples_max_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+110,domain_triples_unseen_run,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+111,domain_triples_unknown_count,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+112,domain_triples_neutral_mean,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+113,host_fives_mean_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+114,host_fives_min_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+115,host_fives_max_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+116,host_fives_fraction_seen,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+117,host_fives_mean_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+118,host_fives_max_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+119,host_fives_unseen_run,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+120,host_fives_unknown_count,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+121,host_fives_neutral_mean,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+122,path_fives_mean_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+123,path_fives_min_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+124,path_fives_max_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+125,path_fives_fraction_seen,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+126,path_fives_mean_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+127,path_fives_max_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+128,path_fives_unseen_run,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+129,path_fives_unknown_count,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+130,path_fives_neutral_mean,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+131,host_terms_mean_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+132,host_terms_min_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+133,host_terms_max_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+134,host_terms_fraction_seen,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+135,host_terms_mean_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+136,host_terms_max_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+137,host_terms_unseen_run,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+138,host_terms_unknown_count,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+139,host_terms_neutral_mean,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+140,initial_folder_mean_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+141,initial_folder_min_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+142,initial_folder_max_ratio,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+143,initial_folder_fraction_seen,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+144,initial_folder_mean_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+145,initial_folder_max_frequency,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+146,initial_folder_unseen_run,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+147,initial_folder_unknown_count,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py
+148,initial_folder_neutral_mean,"Training frequencies for domain, hostname and path fragments",Experimental and submission,src/context_signals.py

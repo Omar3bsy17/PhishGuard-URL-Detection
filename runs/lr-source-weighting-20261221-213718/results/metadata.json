@@ -1,0 +1,18 @@
+{
+  "experiment": "source weighting for LR; no feature selection or threshold sweep",
+  "C": 10.0,
+  "class_encoding": "0=phishing, 1=legitimate",
+  "positive_class_for_metrics": 0,
+  "cv": "same deterministic 10% grouped sample and 5-fold StratifiedGroupKFold as prior LR experiments",
+  "sample_seed": 714,
+  "fold_seed": 21,
+  "weighting": "all weights computed using each training fit partition only; validation/external labels never used for weights",
+  "external_splits_read": [],
+  "models_modified": false,
+  "threshold": 0.5,
+  "candidates": [
+    "baseline_class_balanced",
+    "source_equal_raked",
+    "source_class_equal_cells"
+  ]
+}

@@ -1,0 +1,4 @@
+model,datasets,rows,TP,FP,FN,TN,precision,recall,f1,fpr,fnr,worst_dataset_fpr,datasets_meeting_fpr_5pct,all_datasets_meet_fpr_5pct,note
+Logistic Regression C=10,6,493425,159887,22572,47832,263134,0.876290015839,0.769727372075,0.819559278073,0.0790042911244,0.230272627925,0.130670502324,2,False,Pooled counts are descriptive; per-dataset results remain primary.
+Original Random Forest (FPR<=5% policy),6,493425,164412,23039,43307,262667,0.877093213693,0.791511609434,0.832107700483,0.0806388385263,0.208488390566,0.143095817659,3,False,Pooled counts are descriptive; per-dataset results remain primary.
+Original Random Forest (shipped high-recall mode),6,493425,206926,154972,793,130734,0.571779893782,0.996182342492,0.726544327153,0.542417730114,0.00381765750846,0.85886346217,0,False,Pooled counts are descriptive; per-dataset results remain primary.

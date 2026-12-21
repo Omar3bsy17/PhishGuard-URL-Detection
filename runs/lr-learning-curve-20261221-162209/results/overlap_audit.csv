@@ -1,0 +1,11 @@
+fold,a,b,URL,host,domain,vector
+1,fold_train,held,0,0,0,0
+1,classifier_fit,reference,0,0,0,0
+2,fold_train,held,0,0,0,0
+2,classifier_fit,reference,0,0,0,0
+3,fold_train,held,0,0,0,0
+3,classifier_fit,reference,0,0,0,0
+4,fold_train,held,0,0,0,0
+4,classifier_fit,reference,0,0,0,0
+5,fold_train,held,0,0,0,0
+5,classifier_fit,reference,0,0,0,0

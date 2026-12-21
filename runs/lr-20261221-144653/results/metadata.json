@@ -1,0 +1,10 @@
+{
+  "method": "5-fold StratifiedGroupKFold on deterministic 10% grouped training sample",
+  "fold_seed": 21,
+  "sample_seed": 714,
+  "positive_class_for_metrics": 0,
+  "feature_count": 148,
+  "rows_in_development_sample": 62696,
+  "candidate_count": 16,
+  "note": "No external test sets used; supplied model and existing results were not modified."
+}
